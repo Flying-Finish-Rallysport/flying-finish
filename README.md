@@ -2,7 +2,7 @@
 
 # Flying Finish: a career mode for Richard Burns Rally
 
-**The career Richard Burns Rally never had. Free.**
+**A full rally career for Richard Burns Rally. Free.**
 
 From club rallies to the Global Rally Championship, with a crew, a service park, rivals and a story.
 
