@@ -8,7 +8,7 @@ From club rallies to the Global Rally Championship, with a crew, a service park,
 
 **Website: https://flying-finish-rallysport.github.io**
 
-> **Heads-up: on the new RSF Launcher (the RSF update of 13 Dec 2026), Flying Finish 0.9.0 says NOT READY. A fixed version is coming in the next few days. If your RSF install is from before 13 Dec, it works as it is.**
+> **Flying Finish is being updated for the new RSF Launcher (the RSF update of 13 Dec 2026). Downloads are back soon.**
 
 ## Download
 
