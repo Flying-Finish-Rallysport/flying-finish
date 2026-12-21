@@ -10,14 +10,14 @@ From club rallies to the Global Rally Championship, with a crew, a service park,
 
 ## Download
 
-> **0.9.5: fixes cars "not linked to physics", so the first stage can be driven.** Cars RSF downloads after you installed Flying Finish now link by themselves. It also has the 0.9.4 NO STAGES YET fix, the 0.9.3 UI SIZE option and every 0.9.2 install fix.
+> **0.9.6: RBR now comes to the front, full screen, when you press DRIVE.** Flying Finish no longer stays in front of the game. It also has the 0.9.5 car-link fix, the 0.9.4 NO STAGES YET fix, the 0.9.3 UI SIZE option and every 0.9.2 install fix.
 
 Get every file from the **[latest release](https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest)**:
 
-- `FlyingFinish-Setup-0.9.5.exe`
-- `FlyingFinish-Setup-0.9.5-1.bin`
-- `FlyingFinish-Setup-0.9.5-2.bin`
-- `FlyingFinish-Setup-0.9.5-3.bin`
+- `FlyingFinish-Setup-0.9.6.exe`
+- `FlyingFinish-Setup-0.9.6-1.bin`
+- `FlyingFinish-Setup-0.9.6-2.bin`
+- `FlyingFinish-Setup-0.9.6-3.bin`
 
 All of them are needed. Put them in the same folder.
 
@@ -32,10 +32,10 @@ All of them are needed. Put them in the same folder.
 ## Install
 
 1. Download **all four files** into the same folder.
-2. Run `FlyingFinish-Setup-0.9.5.exe`. It finds the .bin files by itself. If one is missing it asks for "disk 2": download that file into the same folder and click OK.
+2. Run `FlyingFinish-Setup-0.9.6.exe`. It finds the .bin files by itself. If one is missing it asks for "disk 2": download that file into the same folder and click OK.
 3. Flying Finish isn't code-signed, so Windows says **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
    To check the files first, open PowerShell in that folder and run
-   `Get-FileHash .\FlyingFinish-Setup-0.9.5* -Algorithm SHA256`
+   `Get-FileHash .\FlyingFinish-Setup-0.9.6* -Algorithm SHA256`
    and compare with the checksums in the release notes.
 4. Point setup at your RSF Richard Burns Rally folder, and choose where Flying Finish goes (not under Program Files).
 5. Setup copies the game into its own folder. On a big install that takes a while. Then Flying Finish opens. Your first career starts at a festival. Go and meet people.
