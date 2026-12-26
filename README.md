@@ -10,14 +10,14 @@ From club rallies to the Global Rally Championship, with a crew, a service park,
 
 ## Download
 
-> **1.0.1: three fixes from player reports.** RallySimFans stages that crashed while loading now load (the RSF Launcher stages built on another stage), RBR no longer opens in a window on 1440p and other large screens (Flying Finish reads the RSF Launcher's own screen setting), and careers carried over from an earlier version no longer show rounds with no stages. Everything in 1.0 is still here: car physics linked on a fresh RSF install, RBR full screen in front of the game, the RBRControls crash fixed, skippable tutorials and UI SIZE.
+> **1.0.2: DRIVE no longer hangs on loading.** DRIVE no longer sits on "loading" for ever on a RallySimFans install with a lot of stages: it now prepares only the stages of the rally you start, and the rest quietly in the background. Already on 1.0.1? You only need the small update. [FlyingFinish-Update-1.0.2.exe](https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest/download/FlyingFinish-Update-1.0.2.exe) (run it with Flying Finish and RBR closed; your careers stay).
 
 Get every file from the **[latest release](https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest)**:
 
-- `FlyingFinish-Setup-1.0.1.exe`
-- `FlyingFinish-Setup-1.0.1-1.bin`
-- `FlyingFinish-Setup-1.0.1-2.bin`
-- `FlyingFinish-Setup-1.0.1-3.bin`
+- `FlyingFinish-Setup-1.0.2.exe`
+- `FlyingFinish-Setup-1.0.2-1.bin`
+- `FlyingFinish-Setup-1.0.2-2.bin`
+- `FlyingFinish-Setup-1.0.2-3.bin`
 
 All of them are needed. Put them in the same folder.
 
@@ -32,10 +32,10 @@ All of them are needed. Put them in the same folder.
 ## Install
 
 1. Download **all four files** into the same folder.
-2. Run `FlyingFinish-Setup-1.0.1.exe`. It finds the .bin files by itself. If one is missing it asks for "disk 2": download that file into the same folder and click OK.
+2. Run `FlyingFinish-Setup-1.0.2.exe`. It finds the .bin files by itself. If one is missing it asks for "disk 2": download that file into the same folder and click OK.
 3. Flying Finish isn't code-signed, so Windows says **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
    To check the files first, open PowerShell in that folder and run
-   `Get-FileHash .\FlyingFinish-Setup-1.0.1* -Algorithm SHA256`
+   `Get-FileHash .\FlyingFinish-Setup-1.0.2* -Algorithm SHA256`
    and compare with the checksums in the release notes.
 4. Point setup at your RSF Richard Burns Rally folder, and choose where Flying Finish goes (not under Program Files).
 5. Setup copies the game into its own folder. On a big install that takes a while. Then Flying Finish opens. Your first career starts at a festival. Go and meet people.
